@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F2E480;
+     font-family: "Poppins", sans-serif;
+     color: #eee; 
+     overflow: hidden;
+}
+.app_container{
+    width: 70vw;
+    height: 95vh;
+    justify-self: center;
+    margin-top: 15px;
+    
+    /* transform: translate(-50%,100%); */
+    background-color: #F2E480;
+    box-shadow:0 0 20px #00000021;
+    display: flex;
+    justify-content: center;
+    border-radius: 20px;
+    align-items: center;
+    gap: 5vh;
+    flex-direction: column;
+    position: relative;
+}
+.user_bar{
+    height: 50px;
+    width: 40%;
+    /* margin-top: -10px; */
+    border-radius: 20px; 
+    background-color: #CC5C43;
+    display: flex;
+
+
+}
+
+.player{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.player--1{
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    background-color: #CC5C43;
+    
+}.player--2{
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    
+}
+.board{
+    width: 50%;
+    height: 75%;
+    /* background-color: #fff; */
+    /* border: 5px solid brown; */
+    border-radius:25px ;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+}
+.border_area{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: none;
+    background-color: #fdf29f23;
+    
+}
+
+.message_container{
+    position: absolute;
+    top: 20vh;
+    left: 50px;
+    
+}
+.message {
+    font-family: inherit; 
+    color: #CC5C43;
+    font-size: 25px;
+}
+
+.game_controll{
+    position: absolute;
+    top: 10vh;
+    left: 50px;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+.btn{
+    padding: 15px 20px;
+    border: none;
+    border-radius: 30px;
+    
+    /* font-family: "Poppins", sans-serif; */
+    border: solid 3px #CC5C43;
+    box-shadow: 0 0 10px #93554798;
+    background-color: #CC5C43;
+    color: #eee;
+font-weight: 800;
+font-size: medium;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.5s ;
+}
+.btn:hover{
+    color: #df5435;
+    transform: scale(1.1);
+    background-color: transparent;
+    text-shadow: 0 0 5px#e9a99b;
+}
+
+/* vertical separators */
+#board--0,
+#board--1,
+#board--3,
+#board--4,
+#board--6,
+#board--7{
+    border-right: 8px solid #CC5C43;
+}
+
+/* horizontal separators */
+#board--0,
+#board--1,
+#board--2,
+#board--3,
+#board--4,
+#board--5{
+    border-bottom: 8px solid #CC5C43;
+}
+:root{
+    --grid-line: #F5F8FF;
+    --grid-glow: #2ef1ffa9;
+    --radius: 16px;
+}
+
+
+
+/* rounded outer corners */
+#board--0{
+    border-top-left-radius: var(--radius);
+}
+#board--2{
+    border-top-right-radius: var(--radius);
+}
+#board--6{
+    border-bottom-left-radius: var(--radius);
+}
+#board--8{
+    border-bottom-right-radius: var(--radius);
+}
+.element {
+    transition: all 0.3s ease;
+}
+.blurred .element {
+    opacity: 0.2;
+    filter: blur(1px);
+    transform: scale(0.9);
+}
+.winner .element {
+    opacity: 1;
+    filter: none;
+    transform: scale(1.2);
+    
+    border-radius: 10px;
+    }
+
